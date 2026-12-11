@@ -1,0 +1,30 @@
+# Secrets and local state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite*
+*.db
+private/
+data/real/
+logs/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# JS
+node_modules/
+dist/
+coverage/
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
